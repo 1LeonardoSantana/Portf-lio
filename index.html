@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo DEV </title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo"><span>./</span> Leo dev.portfolio</div>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades">Skills</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-left">
+            <p class="hero-tag">disponível para projetos</p>
+            <h1>Olá, sou<br><span class="name-accent">Leonardo Santana</span></h1>
+            <p class="hero-sub"><span>Desenvolvedor</span> </p>
+            <p class="hero-desc">
+                Sou estudante de Ciência da Computação, atualmente cursando o 3º período, com foco em
+                desenvolvimento back-end.
+
+                Estou direcionando meus estudos para JavaScript e Node.js, buscando desenvolver habilidades em APIs e
+                lógica de sistemas. Possuo conhecimento em HTML , CSS e JavaScript, criando interfaces organizadas e
+                responsivas.
+
+                Futuramente, pretendo aprender Python para ampliar minha atuação na área de tecnologia. Sou dedicado e
+                estou em constante evolução como desenvolvedor.
+            </p>
+            <div class="hero-cta">
+                <a href="#projetos" class="btn-primary">Ver projetos</a>
+                <a href="#contato" class="btn-outline">Contato</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="code-card">
+                <div class="code-header">
+                    <div class="dot dot-r"></div>
+                    <div class="dot dot-y"></div>
+                    <div class="dot dot-g"></div>
+                    <span class="code-filename">dev.ts</span>
+                </div>
+                <div>
+                    <span class="ln">01</span><span class="kw">const</span> <span class="fn">dev</span> = {<br>
+                    <span class="ln">02</span>&nbsp;&nbsp;<span class="type">nome</span>: <span class="str">"Leonardo
+                        Santana"</span>,<br>
+                    <span class="ln">03</span>&nbsp;&nbsp;<span class="type">foco</span>: <span class="str">"Back-end
+                        Developer"</span>,<br>
+                    <span class="ln">04</span>&nbsp;&nbsp;<span class="type">stack</span>: [<span
+                        class="str">"Node.js"</span>, <span class="str">"JavaScript"</span>],<br>
+                    <span class="ln">05</span>&nbsp;&nbsp;<span class="type">skills</span>: [<span
+                        class="str">"HTML"</span>, <span class="str">"CSS"</span>],<br>
+                    <span class="ln">06</span>&nbsp;&nbsp;<span class="type">cafe</span>: <span
+                        class="str">"∞"</span>,<br>
+                    <span class="ln">07</span>&nbsp;&nbsp;<span class="fn">build</span>: () <span class="kw">=></span>
+                    {<br>
+                    <span class="ln">08</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="cm">// construindo soluções
+                        eficientes</span><br>
+                    <span class="ln">09</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="kw">return</span> <span
+                        class="str">"🚀"</span>;<br>
+                    <span class="ln">10</span>&nbsp;&nbsp;}<br>
+                    <span class="ln">11</span>};<br>
+                    <span class="ln">12</span><br>
+                    <span class="ln">13</span><span class="fn">dev</span>.<span class="fn">build</span>();
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre">
+        <div class="section-header reveal">
+            <p class="section-num">01 — SOBRE MIM</p>
+            <h2 class="section-title">Quem sou eu</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>Sou estudante de Ciência da Computação e desenvolvedor focado em <strong>back-end</strong>,
+                    apaixonado por tecnologia e pela construção de soluções eficientes e escaláveis. </p>
+                <p>
+                    Tenho base em <strong>HTML</strong> e <strong>CSS</strong>, mas meu foco está no desenvolvimento
+                    <strong>server-side</strong> com <strong>Node.js</strong>, criando aplicações robustas e de alta
+                    performance.
+                </p>
+                <p>
+                    Estou em constante evolução, buscando aprofundar meus conhecimentos em arquitetura de sistemas,
+                    APIs e banco de dados. Futuramente, pretendo expandir meu repertório com <strong>Python</strong>,
+                    crescendo cada vez mais como desenvolvedor.
+                </p>
+            </div>
+            <div class="about-stats reveal">
+                <div class="stat-card">
+                    <div class="stat-num">3º</div>
+                    <div class="stat-label">Período em Ciência da Computação</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">Base</div>
+                    <div class="stat-label">Conhecimento em HTML e CSS</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">Foco</div>
+                    <div class="stat-label">Desenvolvimento Back-end</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">∞</div>
+                    <div class="stat-label">Aprendizado contínuo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades">
+        <div class="section-header reveal">
+            <p class="section-num">02 — HABILIDADES</p>
+            <h2 class="section-title">Stack & Ferramentas</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="skills-legend reveal">
+            <span class="legend-item"><span class="legend-dot dot-know"></span> Já domino</span>
+            <span class="legend-item"><span class="legend-dot dot-learning"></span> Aprendendo</span>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-group reveal">
+                <div class="skill-icon">🌐</div>
+                <h3>Front-end</h3>
+                <div class="skill-tags">
+                    <span class="tag tag-know">HTML</span>
+                    <span class="tag tag-know">CSS</span>
+                    <span class="tag tag-know">JavaScript</span>
+                    <span class="tag tag-learning">React</span>
+                    <span class="tag tag-learning">Tailwind</span>
+                </div>
+            </div>
+            <div class="skill-group reveal">
+                <div class="skill-icon">🛠️</div>
+                <h3>Back-end</h3>
+                <div class="skill-tags">
+                    <span class="tag tag-know">Node.js</span>
+                    <span class="tag tag-know">Express</span>
+                    <span class="tag tag-know">REST APIs</span>
+                    <span class="tag tag-learning">Python</span>
+                    <span class="tag tag-learning">GraphQL</span>
+                </div>
+            </div>
+            <div class="skill-group reveal">
+                <div class="skill-icon">🗄️</div>
+                <h3>Banco de dados</h3>
+                <div class="skill-tags">
+                    <span class="tag tag-know">PostgreSQL</span>
+                    <span class="tag tag-learning">MongoDB</span>
+                    <span class="tag tag-learning">Prisma</span>
+                </div>
+            </div>
+            <div class="skill-group reveal">
+                <div class="skill-icon">⚙️</div>
+                <h3>Ferramentas</h3>
+                <div class="skill-tags">
+                    <span class="tag tag-know">Git</span>
+                    <span class="tag tag-know">GitHub</span>
+                    <span class="tag tag-learning">Docker</span>
+                    <span class="tag tag-learning">Linux</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos">
+        <div class="section-header reveal">
+            <p class="section-num">03 — PROJETOS</p>
+            <h2 class="section-title">O que construí</h2>
+            <div class="section-line"></div>
+        </div>
+        <div class="projects-grid">
+
+            <div class="project-card reveal">
+                <p class="project-num">PROJETO_01</p>
+                <h3>Plataforma de Estudos</h3>
+                <p class="project-desc">API back-end para gerenciamento de estudos, construída com Node.js e
+                    PostgreSQL. Estrutura de rotas RESTful, conexão com banco de dados relacional e lógica
+                    server-side.</p>
+                <div class="project-stack">
+                    <span class="stack-tag">Node.js</span>
+                    <span class="stack-tag">Express</span>
+                    <span class="stack-tag">PostgreSQL</span>
+                    <span class="stack-tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/1LeonardoSantana/plataforma-estudos" target="_blank" class="project-link">⌥ GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <p class="project-num">PROJETO_02</p>
+                <h3>Mãos que Acolhem</h3>
+                <p class="project-desc">Plataforma web voltada para apoiar pessoas idosas, com interface acessível e
+                    intuitiva. Desenvolvida com HTML, CSS, JavaScript e PHP — focada em facilitar o acesso a
+                    informações e serviços.</p>
+                <div class="project-stack">
+                    <span class="stack-tag">HTML</span>
+                    <span class="stack-tag">CSS</span>
+                    <span class="stack-tag">JavaScript</span>
+                    <span class="stack-tag">PHP</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/1LeonardoSantana/Maos-que-acolhem-" target="_blank" class="project-link">⌥ GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <p class="project-num">PROJETO_03</p>
+                <h3>Cardápio Digital</h3>
+                <p class="project-desc">Projeto acadêmico de cardápio digital desenvolvido durante a faculdade.
+                    Interface para exibição de itens, categorias e informações de um estabelecimento.</p>
+                <div class="project-stack">
+                    <span class="stack-tag">HTML</span>
+                    <span class="stack-tag">CSS</span>
+                    <span class="stack-tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/1LeonardoSantana/CARDAPIODIGITAL" target="_blank" class="project-link">⌥ GitHub</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+        <div class="contact-inner">
+            <div class="reveal">
+                <p class="section-num" style="text-align:center; margin-bottom:20px;">04 — CONTATO</p>
+                <h2 class="contact-big">Vamos <span class="accent">construir</span><br>algo juntos?</h2>
+                <p class="contact-sub">
+                    Estou aberto a oportunidades, freelas e colaborações.<br>
+                    Me manda uma mensagem — respondo rápido.
+                </p>
+                <a href="mailto:lsantan30@gmail.com" class="contact-email">lsantan30@gmail.com</a>
+                <div class="contact-socials">
+                    <a href="https://github.com/1LeonardoSantana" target="_blank" class="social-btn">GitHub</a>
+                    <a href="#" class="social-btn social-btn-placeholder" title="Em breve">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 — Leonardo Santana </p>
+        <p>Desenvolvido com <span style="color:var(--accent)">❤</span> e muito café</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
